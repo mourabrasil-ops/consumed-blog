@@ -163,6 +163,11 @@
       "id": "2026-11-28-equipe-fotos-circulo",
       "tipo": "css",
       "css": "#equipe .doc-ph{width:112px!important;height:112px!important;min-height:0!important;aspect-ratio:1/1!important;border-radius:50%!important;overflow:hidden!important;margin:20px auto 4px!important;flex:none!important;box-shadow:0 0 0 3px #fff,0 0 0 4px #d9e2ec!important;background:#eef3f8}#equipe .doc-ph img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;transform:scale(1.15);border-radius:0!important}"
+    },
+    {
+      "id": "2026-11-28-equipe-pedro-centro",
+      "tipo": "css",
+      "css": "#equipe .doc-ph img[alt*=\"Pedro\"]{object-position:78% 35%!important;transform:scale(1.35)!important;transform-origin:72% 40%}"
     }
   ]
 }

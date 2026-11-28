@@ -151,6 +151,13 @@
       "id": "2026-11-28-flush-logo-paginas-internas",
       "tipo": "css",
       "css": "/* logo leve nas páginas internas (snippet 5) */"
+    },
+    {
+      "id": "2026-11-28-foto-centro-cirurgico-leve",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2025/08/IMG-20250520-WA0266.jpg\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">",
+      "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp 520w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-720.webp 720w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-900.webp 900w\" sizes=\"(max-width: 900px) 92vw, 509px\" width=\"720\" height=\"901\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">"
     }
   ]
 }

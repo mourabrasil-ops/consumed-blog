@@ -139,6 +139,13 @@
       "pagina": 1616,
       "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\">",
       "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
+    },
+    {
+      "id": "2026-11-28-logo-sem-espera-consulta",
+      "tipo": "substituir",
+      "pagina": 1565,
+      "de": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\">",
+      "para": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
     }
   ]
 }

@@ -158,6 +158,11 @@
       "pagina": 1616,
       "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2025/08/IMG-20250520-WA0266.jpg\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">",
       "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp 520w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-720.webp 720w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-900.webp 900w\" sizes=\"(max-width: 900px) 92vw, 509px\" width=\"720\" height=\"901\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">"
+    },
+    {
+      "id": "2026-11-28-equipe-fotos-circulo",
+      "tipo": "css",
+      "css": "#equipe .doc-ph{width:112px!important;height:112px!important;min-height:0!important;aspect-ratio:1/1!important;border-radius:50%!important;overflow:hidden!important;margin:20px auto 4px!important;flex:none!important;box-shadow:0 0 0 3px #fff,0 0 0 4px #d9e2ec!important;background:#eef3f8}#equipe .doc-ph img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;transform:scale(1.15);border-radius:0!important}"
     }
   ]
 }

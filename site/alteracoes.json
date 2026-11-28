@@ -125,6 +125,20 @@
       "pagina": 1616,
       "de": "src=\"https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg\"",
       "para": "src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp 640w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-1040.webp 1040w, https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg 1600w\" sizes=\"(max-width: 900px) 94vw, 523px\" width=\"1040\" height=\"694\""
+    },
+    {
+      "id": "2026-11-28-logo-leve-todas",
+      "tipo": "substituir",
+      "pagina": "todas",
+      "de": "2025/08/ConsumedLogoBranco.png",
+      "para": "2026/11/consumed-logo-branco-560.webp"
+    },
+    {
+      "id": "2026-11-28-logo-sem-espera",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\">",
+      "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
     }
   ]
 }

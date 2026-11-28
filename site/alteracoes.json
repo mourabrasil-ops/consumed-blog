@@ -146,6 +146,11 @@
       "pagina": 1565,
       "de": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\">",
       "para": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
+    },
+    {
+      "id": "2026-11-28-flush-logo-paginas-internas",
+      "tipo": "css",
+      "css": "/* logo leve nas páginas internas (snippet 5) */"
     }
   ]
 }

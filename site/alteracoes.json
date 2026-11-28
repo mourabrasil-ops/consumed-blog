@@ -113,6 +113,11 @@
       "pagina": "todas",
       "de": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p>",
       "para": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p><p>Consumed Clínica de Olhos · unidade única em Nova Iguaçu – RJ, sem filiais.</p>"
+    },
+    {
+      "id": "2026-11-28-flush-site-leve",
+      "tipo": "css",
+      "css": "/* site leve: páginas novas sem restos do tema antigo (snippet 7) */"
     }
   ]
 }

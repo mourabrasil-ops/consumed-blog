@@ -229,6 +229,32 @@
       "pagina": 454,
       "de": " e não pedimos dados pessoais pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p>",
       "para": " e não pedimos dados de saúde pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p><h2>Formulário de mensagem</h2><p>Se você nos escrever pelo formulário \"Mande uma mensagem\", recebemos o seu nome, telefone, e-mail (se informado), o assunto e o texto da mensagem. Usamos esses dados apenas para responder a você, pelo canal que escolher (WhatsApp, ligação ou e-mail). Eles não são vendidos nem usados para propaganda. A mensagem chega ao e-mail oficial da clínica e fica guardada no sistema do site por até 12 meses; depois é apagada automaticamente. Não envie resultados de exames ou documentos pelo formulário. Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p>"
+    },
+    {
+      "id": "2026-11-29-form-sai-do-rodape",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section>",
+      "para": ""
+    },
+    {
+      "id": "2026-11-29-form-junto-contato",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "</section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">",
+      "para": "</section><section id=\"mensagem\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">"
+    },
+    {
+      "id": "2026-11-29-menu-contato-form",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "href=\"#contato\">Contato",
+      "para": "href=\"#mensagem\">Contato"
+    },
+    {
+      "id": "2026-11-29-form-css2",
+      "tipo": "css",
+      "css": "#mensagem{scroll-margin-top:96px}section#mensagem{padding:8px 0 48px}@media(max-width:700px){section#mensagem{padding:4px 0 32px}}"
     }
   ]
 }

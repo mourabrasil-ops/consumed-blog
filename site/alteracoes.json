@@ -222,6 +222,13 @@
       "id": "2026-11-29-formulario-css",
       "tipo": "css",
       "css": "#mensagem.bg-soft{padding:48px 0}@media(max-width:700px){#mensagem.bg-soft{padding:32px 0}#mensagem .cxf{padding:18px 16px;border-radius:12px}}"
+    },
+    {
+      "id": "2026-11-29-privacidade-formulario",
+      "tipo": "substituir",
+      "pagina": 454,
+      "de": " e não pedimos dados pessoais pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p>",
+      "para": " e não pedimos dados de saúde pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p><h2>Formulário de mensagem</h2><p>Se você nos escrever pelo formulário \"Mande uma mensagem\", recebemos o seu nome, telefone, e-mail (se informado), o assunto e o texto da mensagem. Usamos esses dados apenas para responder a você, pelo canal que escolher (WhatsApp, ligação ou e-mail). Eles não são vendidos nem usados para propaganda. A mensagem chega ao e-mail oficial da clínica e fica guardada no sistema do site por até 12 meses; depois é apagada automaticamente. Não envie resultados de exames ou documentos pelo formulário. Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p>"
     }
   ]
 }

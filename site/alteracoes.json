@@ -196,6 +196,13 @@
       "pagina": 1616,
       "de": "\"telephone\": \"+55-21-2667-0532\"",
       "para": "\"telephone\": \"+55-21-2667-0532\", \"email\": \"contato@cmdolhos.com.br\""
+    },
+    {
+      "id": "2026-11-29-email-contato-inicio",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532</dd>",
+      "para": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532<br>E-mail <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a></dd>"
     }
   ]
 }

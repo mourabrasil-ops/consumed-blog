@@ -168,6 +168,34 @@
       "id": "2026-11-28-equipe-pedro-centro",
       "tipo": "css",
       "css": "#equipe .doc-ph img[alt*=\"Pedro\"]{object-position:78% 35%!important;transform:scale(1.35)!important;transform-origin:72% 40%}"
+    },
+    {
+      "id": "2026-11-29-email-contato",
+      "tipo": "substituir",
+      "pagina": 15,
+      "de": "<h3>Horário de atendimento</h3>",
+      "para": "<h3>E-mail</h3><p>E-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Para convênios, empresas e envio de documentos. Para agendar, prefira o WhatsApp.</p><h3>Horário de atendimento</h3>"
+    },
+    {
+      "id": "2026-11-29-email-rodape-inicio",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>Diretor técnico",
+      "para": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>E-mail oficial: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Diretor técnico"
+    },
+    {
+      "id": "2026-11-29-email-privacidade",
+      "tipo": "substituir",
+      "pagina": 454,
+      "de": "<h2>Contato</h2><p>",
+      "para": "<h2>Contato</h2><p>Para pedidos sobre os seus dados pessoais (LGPD), escreva para o e-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p><p>"
+    },
+    {
+      "id": "2026-11-29-email-ficha-google",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "\"telephone\": \"+55-21-2667-0532\"",
+      "para": "\"telephone\": \"+55-21-2667-0532\", \"email\": \"contato@cmdolhos.com.br\""
     }
   ]
 }

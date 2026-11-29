@@ -203,6 +203,25 @@
       "pagina": 1616,
       "de": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532</dd>",
       "para": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532<br>E-mail <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a></dd>"
+    },
+    {
+      "id": "2026-11-29-formulario-inicio",
+      "tipo": "substituir",
+      "pagina": 1616,
+      "de": "<footer><div class=\"wrap\"><div class=\"grid\">",
+      "para": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><footer><div class=\"wrap\"><div class=\"grid\">"
+    },
+    {
+      "id": "2026-11-29-formulario-contato",
+      "tipo": "substituir",
+      "pagina": 15,
+      "de": "Para agendar, prefira o WhatsApp.</p>",
+      "para": "Para agendar, prefira o WhatsApp.</p><div id=\"mensagem\" style=\"margin:18px 0 26px\">[cx_contato_form origem=\"contato\" titulo=\"Mande uma mensagem\"]</div>"
+    },
+    {
+      "id": "2026-11-29-formulario-css",
+      "tipo": "css",
+      "css": "#mensagem.bg-soft{padding:48px 0}@media(max-width:700px){#mensagem.bg-soft{padding:32px 0}#mensagem .cxf{padding:18px 16px;border-radius:12px}}"
     }
   ]
 }

@@ -274,6 +274,25 @@
    "id": "2026-12-01-flush-catarata",
    "tipo": "css",
    "css": "/* flush 2026-12-01 catarata */"
+  },
+  {
+   "id": "2026-12-01-home-card-glaucoma",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<a class=\"card\" href=\"https://consumedolhos.com.br/glaucoma/\">",
+   "para": "<a class=\"card\" href=\"https://consumedolhos.com.br/especialista-glaucoma-nova-iguacu/\">"
+  },
+  {
+   "id": "2026-12-01-glaucoma-botao",
+   "tipo": "substituir",
+   "pagina": 1600,
+   "de": "com centro cirúrgico próprio no Centro de Nova Iguaçu.</p>",
+   "para": "com centro cirúrgico próprio no Centro de Nova Iguaçu.</p><div style=\"text-align:center;background:#eaf7ef;border:1px solid #bfe5cc;border-radius:12px;padding:16px 12px;margin:18px 0 22px;\"><p style=\"font-size:18px;font-weight:700;margin:0 0 4px;\">Glaucoma: tudo feito aqui na clínica</p><p style=\"margin:0 0 10px;\">Consulta com a equipe de glaucoma · campo visual e OCT · laser · cirurgia</p><a href=\"/especialista-glaucoma-nova-iguacu/\" style=\"display:inline-block;padding:14px 22px;border-radius:10px;background:#1f9d55;color:#fff;font-size:18px;font-weight:700;text-decoration:none;\">Ver como funciona e agendar</a></div>"
+  },
+  {
+   "id": "2026-12-01-flush-glaucoma",
+   "tipo": "css",
+   "css": "/* flush 2026-12-01 glaucoma */"
   }
  ]
 }

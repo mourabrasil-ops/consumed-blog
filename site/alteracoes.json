@@ -1,260 +1,279 @@
 {
-  "_como_usar": "Cada alteração tem um id único e é aplicada UMA vez. tipo: substituir (de/para, pagina = número da página ou 'todas'), css, desfazer (alvo = id). Status: https://consumedolhos.com.br/wp-json/consumed/v1/alteracoes",
-  "alteracoes": [
-    {
-      "id": "2026-11-27-convenios-texto",
-      "tipo": "substituir",
-      "pagina": 1565,
-      "de": "Atendimento particular e por convênios.",
-      "para": "Atendimento particular e pelos convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame."
-    },
-    {
-      "id": "2026-11-27-convenios-texto-135",
-      "tipo": "substituir",
-      "pagina": 135,
-      "de": "Atendimento particular e por convênios.",
-      "para": "Atendimento particular e pelos convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame."
-    },
-    {
-      "id": "2026-11-27-conv-catarata",
-      "tipo": "substituir",
-      "pagina": 1548,
-      "de": "Atendemos diversos convênios. Fale com a nossa equipe para confirmar a cobertura do seu plano antes da consulta.",
-      "para": "Atendemos os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame. Fale com a nossa equipe para confirmar a cobertura do seu plano antes da consulta."
-    },
-    {
-      "id": "2026-11-27-conv-retina",
-      "tipo": "substituir",
-      "pagina": 1549,
-      "de": "Atendemos diversos convênios. Fale com a nossa equipe",
-      "para": "Atendemos os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame. Fale com a nossa equipe"
-    },
-    {
-      "id": "2026-11-27-conv-glaucoma",
-      "tipo": "substituir",
-      "pagina": 1600,
-      "de": "Atendemos particular e diversos convênios para consultas, exames e cirurgia.",
-      "para": "Atendemos particular e os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame para consultas, exames e cirurgia."
-    },
-    {
-      "id": "2026-11-27-conv-glaucoma-lateral",
-      "tipo": "substituir",
-      "pagina": 1600,
-      "de": "Atendimento particular e por convênios.",
-      "para": "Aceitamos Bradesco, Porto Seguro, Unimed e outros convênios."
-    },
-    {
-      "id": "2026-11-27-conv-plastica-lateral",
-      "tipo": "substituir",
-      "pagina": 1573,
-      "de": "Atendimento particular e por convênios.",
-      "para": "Aceitamos Bradesco, Porto Seguro, Unimed e outros convênios."
-    },
-    {
-      "id": "2026-11-28-depoimentos-css",
-      "tipo": "css",
-      "css": "#depoimentos{padding:56px 0}#depoimentos h2{text-align:center}#depoimentos .lead{text-align:center}.cx-dep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}.cx-dep-card{margin:0;background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(16,42,67,.06);display:flex;flex-direction:column}.cx-dep-stars{color:#f4b400;font-size:18px;letter-spacing:2px;margin-bottom:10px}.cx-dep-card blockquote{margin:0 0 14px;font-size:15.5px;line-height:1.6;color:#243b53;flex:1}.cx-dep-card figcaption{font-size:14px;color:#627d98}.cx-dep-card figcaption strong{color:#102a43}.cx-dep-more{text-align:center;margin-top:24px}.cx-dep-more a{font-weight:600}"
-    },
-    {
-      "id": "2026-11-28-depoimentos-home",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<section id=\"blog\" class=\"bg-soft\">",
-      "para": "<section id=\"depoimentos\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section><section id=\"blog\" class=\"bg-soft\">"
-    },
-    {
-      "id": "2026-11-28-depoimentos-css2",
-      "tipo": "css",
-      "css": "#depoimentos .cx-dep-card{padding:24px 24px 20px!important;margin:0!important}#depoimentos .cx-dep-card blockquote{border:0!important;padding:0!important;margin:0 0 14px!important;background:none!important;font-style:normal!important;quotes:none}#depoimentos .cx-dep-card blockquote::before,#depoimentos .cx-dep-card blockquote::after{content:none!important}#depoimentos .lead{text-align:center!important;max-width:none}#depoimentos .cx-dep-stars{line-height:1}"
-    },
-    {
-      "id": "2026-11-28-depoimentos-remove-old",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<section id=\"depoimentos\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section>",
-      "para": ""
-    },
-    {
-      "id": "2026-11-28-depoimentos-topo",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<section id=\"cirurgias\">",
-      "para": "<section id=\"depoimentos\" class=\"bg-soft\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section><section id=\"cirurgias\">"
-    },
-    {
-      "id": "2026-11-28-nota-link",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<div class=\"rating\">",
-      "para": "<div class=\"rating\" role=\"link\" tabindex=\"0\" title=\"Ver o que os pacientes dizem\" onclick=\"document.getElementById('depoimentos').scrollIntoView({behavior:'smooth'})\">"
-    },
-    {
-      "id": "2026-11-28-depoimentos-css3",
-      "tipo": "css",
-      "css": "@media (max-width:700px){#depoimentos .cx-dep-card:nth-child(n+4){display:none}}.hero .rating[onclick],.rating[onclick]{cursor:pointer}.rating[onclick] b{text-decoration:underline;text-underline-offset:3px}#depoimentos{scroll-margin-top:90px}"
-    },
-    {
-      "id": "2026-11-28-depoimentos-link-busca",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\"",
-      "para": "<p class=\"cx-dep-more\"><a href=\"https://www.google.com/search?q=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u+avalia%C3%A7%C3%B5es\""
-    },
-    {
-      "id": "2026-11-28-schema-clinica",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<section id=\"depoimentos\"",
-      "para": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": [\"MedicalClinic\", \"MedicalBusiness\"], \"@id\": \"https://consumedolhos.com.br/#clinica\", \"name\": \"Consumed Clínica de Olhos\", \"alternateName\": \"Consumed Olhos\", \"legalName\": \"Consumed Consultórios Médicos Ltda\", \"taxID\": \"05.894.660/0001-87\", \"description\": \"Clínica oftalmológica com centro cirúrgico próprio no Centro de Nova Iguaçu (RJ). Unidade única, sem filiais.\", \"url\": \"https://consumedolhos.com.br/\", \"telephone\": \"+55-21-2667-0532\", \"foundingDate\": \"2011\", \"medicalSpecialty\": \"Ophthalmologic\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"Rua Coronel Bernardino de Melo, 1679\", \"addressLocality\": \"Nova Iguaçu\", \"addressRegion\": \"RJ\", \"postalCode\": \"26255-140\", \"addressCountry\": \"BR\"}, \"areaServed\": [\"Nova Iguaçu\", \"Mesquita\", \"Nilópolis\", \"Belford Roxo\", \"Baixada Fluminense\"], \"openingHoursSpecification\": [{\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\"], \"opens\": \"08:00\", \"closes\": \"17:00\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": \"Saturday\", \"opens\": \"08:00\", \"closes\": \"12:00\"}], \"sameAs\": [\"https://www.instagram.com/consumedolhos/\", \"https://maps.google.com/?cid=2315358663671538996\"]}</script><section id=\"depoimentos\""
-    },
-    {
-      "id": "2026-11-28-rodape-unidade-unica",
-      "tipo": "substituir",
-      "pagina": "todas",
-      "de": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p>",
-      "para": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p><p>Consumed Clínica de Olhos · unidade única em Nova Iguaçu – RJ, sem filiais.</p>"
-    },
-    {
-      "id": "2026-11-28-flush-site-leve",
-      "tipo": "css",
-      "css": "/* site leve: páginas novas sem restos do tema antigo (snippet 7) */"
-    },
-    {
-      "id": "2026-11-28-foto-topo-leve",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "src=\"https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg\"",
-      "para": "src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp 640w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-1040.webp 1040w, https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg 1600w\" sizes=\"(max-width: 900px) 94vw, 523px\" width=\"1040\" height=\"694\""
-    },
-    {
-      "id": "2026-11-28-logo-leve-todas",
-      "tipo": "substituir",
-      "pagina": "todas",
-      "de": "2025/08/ConsumedLogoBranco.png",
-      "para": "2026/11/consumed-logo-branco-560.webp"
-    },
-    {
-      "id": "2026-11-28-logo-sem-espera",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\">",
-      "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
-    },
-    {
-      "id": "2026-11-28-logo-sem-espera-consulta",
-      "tipo": "substituir",
-      "pagina": 1565,
-      "de": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\">",
-      "para": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
-    },
-    {
-      "id": "2026-11-28-flush-logo-paginas-internas",
-      "tipo": "css",
-      "css": "/* logo leve nas páginas internas (snippet 5) */"
-    },
-    {
-      "id": "2026-11-28-foto-centro-cirurgico-leve",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2025/08/IMG-20250520-WA0266.jpg\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">",
-      "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp 520w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-720.webp 720w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-900.webp 900w\" sizes=\"(max-width: 900px) 92vw, 509px\" width=\"720\" height=\"901\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">"
-    },
-    {
-      "id": "2026-11-28-equipe-fotos-circulo",
-      "tipo": "css",
-      "css": "#equipe .doc-ph{width:112px!important;height:112px!important;min-height:0!important;aspect-ratio:1/1!important;border-radius:50%!important;overflow:hidden!important;margin:20px auto 4px!important;flex:none!important;box-shadow:0 0 0 3px #fff,0 0 0 4px #d9e2ec!important;background:#eef3f8}#equipe .doc-ph img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;transform:scale(1.15);border-radius:0!important}"
-    },
-    {
-      "id": "2026-11-28-equipe-pedro-centro",
-      "tipo": "css",
-      "css": "#equipe .doc-ph img[alt*=\"Pedro\"]{object-position:78% 35%!important;transform:scale(1.35)!important;transform-origin:72% 40%}"
-    },
-    {
-      "id": "2026-11-29-email-contato",
-      "tipo": "substituir",
-      "pagina": 15,
-      "de": "<h3>Horário de atendimento</h3>",
-      "para": "<h3>E-mail</h3><p>E-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Para convênios, empresas e envio de documentos. Para agendar, prefira o WhatsApp.</p><h3>Horário de atendimento</h3>"
-    },
-    {
-      "id": "2026-11-29-email-rodape-inicio",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>Diretor técnico",
-      "para": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>E-mail oficial: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Diretor técnico"
-    },
-    {
-      "id": "2026-11-29-email-privacidade",
-      "tipo": "substituir",
-      "pagina": 454,
-      "de": "<h2>Contato</h2><p>",
-      "para": "<h2>Contato</h2><p>Para pedidos sobre os seus dados pessoais (LGPD), escreva para o e-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p><p>"
-    },
-    {
-      "id": "2026-11-29-email-ficha-google",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "\"telephone\": \"+55-21-2667-0532\"",
-      "para": "\"telephone\": \"+55-21-2667-0532\", \"email\": \"contato@cmdolhos.com.br\""
-    },
-    {
-      "id": "2026-11-29-email-contato-inicio",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532</dd>",
-      "para": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532<br>E-mail <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a></dd>"
-    },
-    {
-      "id": "2026-11-29-formulario-inicio",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<footer><div class=\"wrap\"><div class=\"grid\">",
-      "para": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><footer><div class=\"wrap\"><div class=\"grid\">"
-    },
-    {
-      "id": "2026-11-29-formulario-contato",
-      "tipo": "substituir",
-      "pagina": 15,
-      "de": "Para agendar, prefira o WhatsApp.</p>",
-      "para": "Para agendar, prefira o WhatsApp.</p><div id=\"mensagem\" style=\"margin:18px 0 26px\">[cx_contato_form origem=\"contato\" titulo=\"Mande uma mensagem\"]</div>"
-    },
-    {
-      "id": "2026-11-29-formulario-css",
-      "tipo": "css",
-      "css": "#mensagem.bg-soft{padding:48px 0}@media(max-width:700px){#mensagem.bg-soft{padding:32px 0}#mensagem .cxf{padding:18px 16px;border-radius:12px}}"
-    },
-    {
-      "id": "2026-11-29-privacidade-formulario",
-      "tipo": "substituir",
-      "pagina": 454,
-      "de": " e não pedimos dados pessoais pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p>",
-      "para": " e não pedimos dados de saúde pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p><h2>Formulário de mensagem</h2><p>Se você nos escrever pelo formulário \"Mande uma mensagem\", recebemos o seu nome, telefone, e-mail (se informado), o assunto e o texto da mensagem. Usamos esses dados apenas para responder a você, pelo canal que escolher (WhatsApp, ligação ou e-mail). Eles não são vendidos nem usados para propaganda. A mensagem chega ao e-mail oficial da clínica e fica guardada no sistema do site por até 12 meses; depois é apagada automaticamente. Não envie resultados de exames ou documentos pelo formulário. Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p>"
-    },
-    {
-      "id": "2026-11-29-form-sai-do-rodape",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section>",
-      "para": ""
-    },
-    {
-      "id": "2026-11-29-form-junto-contato",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "</section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">",
-      "para": "</section><section id=\"mensagem\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">"
-    },
-    {
-      "id": "2026-11-29-menu-contato-form",
-      "tipo": "substituir",
-      "pagina": 1616,
-      "de": "href=\"#contato\">Contato",
-      "para": "href=\"#mensagem\">Contato"
-    },
-    {
-      "id": "2026-11-29-form-css2",
-      "tipo": "css",
-      "css": "#mensagem{scroll-margin-top:96px}section#mensagem{padding:8px 0 48px}@media(max-width:700px){section#mensagem{padding:4px 0 32px}}"
-    }
-  ]
+ "_como_usar": "Cada alteração tem um id único e é aplicada UMA vez. tipo: substituir (de/para, pagina = número da página ou 'todas'), css, desfazer (alvo = id). Status: https://consumedolhos.com.br/wp-json/consumed/v1/alteracoes",
+ "alteracoes": [
+  {
+   "id": "2026-11-27-convenios-texto",
+   "tipo": "substituir",
+   "pagina": 1565,
+   "de": "Atendimento particular e por convênios.",
+   "para": "Atendimento particular e pelos convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame."
+  },
+  {
+   "id": "2026-11-27-convenios-texto-135",
+   "tipo": "substituir",
+   "pagina": 135,
+   "de": "Atendimento particular e por convênios.",
+   "para": "Atendimento particular e pelos convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame."
+  },
+  {
+   "id": "2026-11-27-conv-catarata",
+   "tipo": "substituir",
+   "pagina": 1548,
+   "de": "Atendemos diversos convênios. Fale com a nossa equipe para confirmar a cobertura do seu plano antes da consulta.",
+   "para": "Atendemos os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame. Fale com a nossa equipe para confirmar a cobertura do seu plano antes da consulta."
+  },
+  {
+   "id": "2026-11-27-conv-retina",
+   "tipo": "substituir",
+   "pagina": 1549,
+   "de": "Atendemos diversos convênios. Fale com a nossa equipe",
+   "para": "Atendemos os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame. Fale com a nossa equipe"
+  },
+  {
+   "id": "2026-11-27-conv-glaucoma",
+   "tipo": "substituir",
+   "pagina": 1600,
+   "de": "Atendemos particular e diversos convênios para consultas, exames e cirurgia.",
+   "para": "Atendemos particular e os convênios Unimed (exceto crianças), Bradesco Saúde, Porto Seguro, Mediservice, Klini, Amil, Saúde Caixa, Blue e Hapvida/NotreDame para consultas, exames e cirurgia."
+  },
+  {
+   "id": "2026-11-27-conv-glaucoma-lateral",
+   "tipo": "substituir",
+   "pagina": 1600,
+   "de": "Atendimento particular e por convênios.",
+   "para": "Aceitamos Bradesco, Porto Seguro, Unimed e outros convênios."
+  },
+  {
+   "id": "2026-11-27-conv-plastica-lateral",
+   "tipo": "substituir",
+   "pagina": 1573,
+   "de": "Atendimento particular e por convênios.",
+   "para": "Aceitamos Bradesco, Porto Seguro, Unimed e outros convênios."
+  },
+  {
+   "id": "2026-11-28-depoimentos-css",
+   "tipo": "css",
+   "css": "#depoimentos{padding:56px 0}#depoimentos h2{text-align:center}#depoimentos .lead{text-align:center}.cx-dep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}.cx-dep-card{margin:0;background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(16,42,67,.06);display:flex;flex-direction:column}.cx-dep-stars{color:#f4b400;font-size:18px;letter-spacing:2px;margin-bottom:10px}.cx-dep-card blockquote{margin:0 0 14px;font-size:15.5px;line-height:1.6;color:#243b53;flex:1}.cx-dep-card figcaption{font-size:14px;color:#627d98}.cx-dep-card figcaption strong{color:#102a43}.cx-dep-more{text-align:center;margin-top:24px}.cx-dep-more a{font-weight:600}"
+  },
+  {
+   "id": "2026-11-28-depoimentos-home",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<section id=\"blog\" class=\"bg-soft\">",
+   "para": "<section id=\"depoimentos\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section><section id=\"blog\" class=\"bg-soft\">"
+  },
+  {
+   "id": "2026-11-28-depoimentos-css2",
+   "tipo": "css",
+   "css": "#depoimentos .cx-dep-card{padding:24px 24px 20px!important;margin:0!important}#depoimentos .cx-dep-card blockquote{border:0!important;padding:0!important;margin:0 0 14px!important;background:none!important;font-style:normal!important;quotes:none}#depoimentos .cx-dep-card blockquote::before,#depoimentos .cx-dep-card blockquote::after{content:none!important}#depoimentos .lead{text-align:center!important;max-width:none}#depoimentos .cx-dep-stars{line-height:1}"
+  },
+  {
+   "id": "2026-11-28-depoimentos-remove-old",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<section id=\"depoimentos\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section>",
+   "para": ""
+  },
+  {
+   "id": "2026-11-28-depoimentos-topo",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<section id=\"cirurgias\">",
+   "para": "<section id=\"depoimentos\" class=\"bg-soft\"><div class=\"wrap\"><h2>O que nossos pacientes dizem</h2><p class=\"lead\">Trechos de avaliações publicadas espontaneamente por pacientes no Google.</p><div class=\"cx-dep-grid\"><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Venho da Barra da Tijuca para trazer meu pai e realizar o tratamento dele, e faço questão de destacar o quanto vale a pena encontrar profissionais tão atenciosos, humanos, cuidadosos e comprometidos. Meu agradecimento especial ao Dr. Gelson, pela competência, atenção e carinho, e a todos os funcionários, sem exceção.”</blockquote><figcaption><strong>Priscilla G.</strong> · veio da Barra da Tijuca</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“A gente fica desconfiada quando não conhece o lugar e vai por indicação da Internet, mas dessa vez foi perfeita a indicação. (…) Dra. Gisele muito simpática e explica tudo com paciência.”</blockquote><figcaption><strong>Eliane</strong> · conheceu a clínica pela internet</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Toda a minha família se trata lá, e o atendimento sempre foi muito atencioso, profissional e cuidadoso. (…) Dr. Gelson e Dra. Gisele, que acompanham meus pais e também meus filhos, demonstram muita competência, atenção e carinho.”</blockquote><figcaption><strong>Glenda</strong> · a família toda se trata na clínica</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Se continuo voltando para o tratamento com o Doutor Gelson na Clínica Consumed é em razão de me sentir bem acolhida (…) bem como do carinho com que somos recebidos pela equipe do Centro Cirúrgico.”</blockquote><figcaption><strong>Maria dos A.</strong> · paciente do centro cirúrgico</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Lidar com a burocracia de plano de saúde nem sempre é fácil, mas a atendente teve uma paciência incrível e foi extremamente atenciosa durante todo o processo, resolvendo tudo para nós.”</blockquote><figcaption><strong>Jorge A.</strong> · atendimento pelo plano de saúde</figcaption></figure><figure class=\"cx-dep-card\"><div class=\"cx-dep-stars\" aria-label=\"5 estrelas\">★★★★★</div><blockquote>“Desde o aplicativo, passando pela recepção presencial, vemos rapidez e competência. As recepcionistas são muito educadas e amorosas, o que é muito importante para o público que frequenta a clínica: os idosos.”</blockquote><figcaption><strong>Cristiane</strong> · sobre a recepção</figcaption></figure></div><p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\" target=\"_blank\" rel=\"noopener\">Ver todas as avaliações no Google →</a></p></div></section><section id=\"cirurgias\">"
+  },
+  {
+   "id": "2026-11-28-nota-link",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<div class=\"rating\">",
+   "para": "<div class=\"rating\" role=\"link\" tabindex=\"0\" title=\"Ver o que os pacientes dizem\" onclick=\"document.getElementById('depoimentos').scrollIntoView({behavior:'smooth'})\">"
+  },
+  {
+   "id": "2026-11-28-depoimentos-css3",
+   "tipo": "css",
+   "css": "@media (max-width:700px){#depoimentos .cx-dep-card:nth-child(n+4){display:none}}.hero .rating[onclick],.rating[onclick]{cursor:pointer}.rating[onclick] b{text-decoration:underline;text-underline-offset:3px}#depoimentos{scroll-margin-top:90px}"
+  },
+  {
+   "id": "2026-11-28-depoimentos-link-busca",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<p class=\"cx-dep-more\"><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u\"",
+   "para": "<p class=\"cx-dep-more\"><a href=\"https://www.google.com/search?q=Consumed+Cl%C3%ADnica+de+Olhos+Nova+Igua%C3%A7u+avalia%C3%A7%C3%B5es\""
+  },
+  {
+   "id": "2026-11-28-schema-clinica",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<section id=\"depoimentos\"",
+   "para": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": [\"MedicalClinic\", \"MedicalBusiness\"], \"@id\": \"https://consumedolhos.com.br/#clinica\", \"name\": \"Consumed Clínica de Olhos\", \"alternateName\": \"Consumed Olhos\", \"legalName\": \"Consumed Consultórios Médicos Ltda\", \"taxID\": \"05.894.660/0001-87\", \"description\": \"Clínica oftalmológica com centro cirúrgico próprio no Centro de Nova Iguaçu (RJ). Unidade única, sem filiais.\", \"url\": \"https://consumedolhos.com.br/\", \"telephone\": \"+55-21-2667-0532\", \"foundingDate\": \"2011\", \"medicalSpecialty\": \"Ophthalmologic\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"Rua Coronel Bernardino de Melo, 1679\", \"addressLocality\": \"Nova Iguaçu\", \"addressRegion\": \"RJ\", \"postalCode\": \"26255-140\", \"addressCountry\": \"BR\"}, \"areaServed\": [\"Nova Iguaçu\", \"Mesquita\", \"Nilópolis\", \"Belford Roxo\", \"Baixada Fluminense\"], \"openingHoursSpecification\": [{\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\"], \"opens\": \"08:00\", \"closes\": \"17:00\"}, {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": \"Saturday\", \"opens\": \"08:00\", \"closes\": \"12:00\"}], \"sameAs\": [\"https://www.instagram.com/consumedolhos/\", \"https://maps.google.com/?cid=2315358663671538996\"]}</script><section id=\"depoimentos\""
+  },
+  {
+   "id": "2026-11-28-rodape-unidade-unica",
+   "tipo": "substituir",
+   "pagina": "todas",
+   "de": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p>",
+   "para": "<p>Consultas, exames e cirurgias oftalmológicas no Centro de Nova Iguaçu.</p><p>Consumed Clínica de Olhos · unidade única em Nova Iguaçu – RJ, sem filiais.</p>"
+  },
+  {
+   "id": "2026-11-28-flush-site-leve",
+   "tipo": "css",
+   "css": "/* site leve: páginas novas sem restos do tema antigo (snippet 7) */"
+  },
+  {
+   "id": "2026-11-28-foto-topo-leve",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "src=\"https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg\"",
+   "para": "src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-640.webp 640w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-lampada-fenda-1040.webp 1040w, https://consumedolhos.com.br/wp-content/uploads/2025/09/IMG-20250513-WA0094_zoom_out.jpg 1600w\" sizes=\"(max-width: 900px) 94vw, 523px\" width=\"1040\" height=\"694\""
+  },
+  {
+   "id": "2026-11-28-logo-leve-todas",
+   "tipo": "substituir",
+   "pagina": "todas",
+   "de": "2025/08/ConsumedLogoBranco.png",
+   "para": "2026/11/consumed-logo-branco-560.webp"
+  },
+  {
+   "id": "2026-11-28-logo-sem-espera",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\">",
+   "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
+  },
+  {
+   "id": "2026-11-28-logo-sem-espera-consulta",
+   "tipo": "substituir",
+   "pagina": 1565,
+   "de": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\">",
+   "para": "<img src=\"/wp-content/uploads/2026/11/consumed-logo-branco-560.webp\" alt=\"Consumed Clínica de Olhos\" style=\"height:46px;width:auto;\" width=\"560\" height=\"96\" data-no-lazy=\"1\" loading=\"eager\" decoding=\"async\">"
+  },
+  {
+   "id": "2026-11-28-flush-logo-paginas-internas",
+   "tipo": "css",
+   "css": "/* logo leve nas páginas internas (snippet 5) */"
+  },
+  {
+   "id": "2026-11-28-foto-centro-cirurgico-leve",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2025/08/IMG-20250520-WA0266.jpg\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">",
+   "para": "<img src=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp\" srcset=\"https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-520.webp 520w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-720.webp 720w, https://consumedolhos.com.br/wp-content/uploads/2026/11/consumed-centro-cirurgico-900.webp 900w\" sizes=\"(max-width: 900px) 92vw, 509px\" width=\"720\" height=\"901\" alt=\"Cirurgia oftalmológica no centro cirúrgico da Consumed\" loading=\"lazy\">"
+  },
+  {
+   "id": "2026-11-28-equipe-fotos-circulo",
+   "tipo": "css",
+   "css": "#equipe .doc-ph{width:112px!important;height:112px!important;min-height:0!important;aspect-ratio:1/1!important;border-radius:50%!important;overflow:hidden!important;margin:20px auto 4px!important;flex:none!important;box-shadow:0 0 0 3px #fff,0 0 0 4px #d9e2ec!important;background:#eef3f8}#equipe .doc-ph img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;transform:scale(1.15);border-radius:0!important}"
+  },
+  {
+   "id": "2026-11-28-equipe-pedro-centro",
+   "tipo": "css",
+   "css": "#equipe .doc-ph img[alt*=\"Pedro\"]{object-position:78% 35%!important;transform:scale(1.35)!important;transform-origin:72% 40%}"
+  },
+  {
+   "id": "2026-11-29-email-contato",
+   "tipo": "substituir",
+   "pagina": 15,
+   "de": "<h3>Horário de atendimento</h3>",
+   "para": "<h3>E-mail</h3><p>E-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Para convênios, empresas e envio de documentos. Para agendar, prefira o WhatsApp.</p><h3>Horário de atendimento</h3>"
+  },
+  {
+   "id": "2026-11-29-email-rodape-inicio",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>Diretor técnico",
+   "para": "Rua Coronel Bernardino de Melo, 1679 – Centro, Nova Iguaçu/RJ<br>E-mail oficial: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a><br>Diretor técnico"
+  },
+  {
+   "id": "2026-11-29-email-privacidade",
+   "tipo": "substituir",
+   "pagina": 454,
+   "de": "<h2>Contato</h2><p>",
+   "para": "<h2>Contato</h2><p>Para pedidos sobre os seus dados pessoais (LGPD), escreva para o e-mail oficial da Consumed: <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p><p>"
+  },
+  {
+   "id": "2026-11-29-email-ficha-google",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "\"telephone\": \"+55-21-2667-0532\"",
+   "para": "\"telephone\": \"+55-21-2667-0532\", \"email\": \"contato@cmdolhos.com.br\""
+  },
+  {
+   "id": "2026-11-29-email-contato-inicio",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532</dd>",
+   "para": "<dd>WhatsApp (21) 97294-4307<br>Telefone (21) 2667-0532<br>E-mail <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a></dd>"
+  },
+  {
+   "id": "2026-11-29-formulario-inicio",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<footer><div class=\"wrap\"><div class=\"grid\">",
+   "para": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><footer><div class=\"wrap\"><div class=\"grid\">"
+  },
+  {
+   "id": "2026-11-29-formulario-contato",
+   "tipo": "substituir",
+   "pagina": 15,
+   "de": "Para agendar, prefira o WhatsApp.</p>",
+   "para": "Para agendar, prefira o WhatsApp.</p><div id=\"mensagem\" style=\"margin:18px 0 26px\">[cx_contato_form origem=\"contato\" titulo=\"Mande uma mensagem\"]</div>"
+  },
+  {
+   "id": "2026-11-29-formulario-css",
+   "tipo": "css",
+   "css": "#mensagem.bg-soft{padding:48px 0}@media(max-width:700px){#mensagem.bg-soft{padding:32px 0}#mensagem .cxf{padding:18px 16px;border-radius:12px}}"
+  },
+  {
+   "id": "2026-11-29-privacidade-formulario",
+   "tipo": "substituir",
+   "pagina": 454,
+   "de": " e não pedimos dados pessoais pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p>",
+   "para": " e não pedimos dados de saúde pelo site. O agendamento é feito pelo WhatsApp ou pelo telefone.</p><h2>Formulário de mensagem</h2><p>Se você nos escrever pelo formulário \"Mande uma mensagem\", recebemos o seu nome, telefone, e-mail (se informado), o assunto e o texto da mensagem. Usamos esses dados apenas para responder a você, pelo canal que escolher (WhatsApp, ligação ou e-mail). Eles não são vendidos nem usados para propaganda. A mensagem chega ao e-mail oficial da clínica e fica guardada no sistema do site por até 12 meses; depois é apagada automaticamente. Não envie resultados de exames ou documentos pelo formulário. Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href=\"mailto:contato@cmdolhos.com.br\">contato@cmdolhos.com.br</a>.</p>"
+  },
+  {
+   "id": "2026-11-29-form-sai-do-rodape",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<section id=\"mensagem\" class=\"bg-soft\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section>",
+   "para": ""
+  },
+  {
+   "id": "2026-11-29-form-junto-contato",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "</section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">",
+   "para": "</section><section id=\"mensagem\"><div class=\"wrap\">[cx_contato_form origem=\"inicio\"]</div></section><section style=\"padding-top:0\"><div class=\"wrap\"><div class=\"cta-band\">"
+  },
+  {
+   "id": "2026-11-29-menu-contato-form",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "href=\"#contato\">Contato",
+   "para": "href=\"#mensagem\">Contato"
+  },
+  {
+   "id": "2026-11-29-form-css2",
+   "tipo": "css",
+   "css": "#mensagem{scroll-margin-top:96px}section#mensagem{padding:8px 0 48px}@media(max-width:700px){section#mensagem{padding:4px 0 32px}}"
+  },
+  {
+   "id": "2026-12-01-home-card-catarata-pacote",
+   "tipo": "substituir",
+   "pagina": 1616,
+   "de": "<a class=\"card\" href=\"https://consumedolhos.com.br/catarata/\">",
+   "para": "<a class=\"card\" href=\"https://consumedolhos.com.br/cirurgia-de-catarata-nova-iguacu/\">"
+  },
+  {
+   "id": "2026-12-01-catarata-botao-pacote",
+   "tipo": "substituir",
+   "pagina": 1548,
+   "de": "com centro cirúrgico próprio no Centro de Nova Iguaçu.</p>",
+   "para": "com centro cirúrgico próprio no Centro de Nova Iguaçu.</p><div style=\"text-align:center;background:#eaf7ef;border:1px solid #bfe5cc;border-radius:12px;padding:16px 12px;margin:18px 0 22px;\"><p style=\"font-size:18px;font-weight:700;margin:0 0 4px;\">Pacote cirurgia de catarata: a partir de R$ 5.500</p><p style=\"margin:0 0 10px;\">ou 12x de R$ 458,33 sem juros no cartão · lente importada e exames inclusos</p><a href=\"/cirurgia-de-catarata-nova-iguacu/\" style=\"display:inline-block;padding:14px 22px;border-radius:10px;background:#1f9d55;color:#fff;font-size:18px;font-weight:700;text-decoration:none;\">Ver pacote e preço da cirurgia</a></div>"
+  },
+  {
+   "id": "2026-12-01-flush-catarata",
+   "tipo": "css",
+   "css": "/* flush 2026-12-01 catarata */"
+  }
+ ]
 }

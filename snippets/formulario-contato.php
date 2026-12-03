@@ -45,7 +45,7 @@ function cx_contato_receber(WP_REST_Request $req) {
 	$ip = isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '';
 	$k = 'cx_ct_' . md5($ip);
 	$n = intval(get_transient($k));
-	if ($n >= 5) return $resp(false, 'Muitas mensagens em pouco tempo. Tente mais tarde ou chame no WhatsApp (21) 97294-4307.', 429);
+	if ($n >= 5) return $resp(false, 'Muitas mensagens em pouco tempo. Tente mais tarde ou chame no WhatsApp (21) 97873-4616.', 429);
 
 	$nome = sanitize_text_field(isset($p['nome']) ? $p['nome'] : '');
 	$tel = preg_replace('/\D+/', '', isset($p['telefone']) ? $p['telefone'] : '');
@@ -121,7 +121,7 @@ add_shortcode('cx_contato_form', function ($atts) {
 	$qid = get_queried_object_id();
 	$volta = esc_url($qid ? get_permalink($qid) : home_url('/'));
 	$aviso = '';
-	if (isset($_GET['cxmsg'])) $aviso = $_GET['cxmsg'] === 'ok' ? '<p class="cxf-ok">Mensagem enviada! Vamos responder em horário comercial.</p>' : '<p class="cxf-err">Não foi possível enviar. Confira os campos ou chame no WhatsApp (21) 97294-4307.</p>';
+	if (isset($_GET['cxmsg'])) $aviso = $_GET['cxmsg'] === 'ok' ? '<p class="cxf-ok">Mensagem enviada! Vamos responder em horário comercial.</p>' : '<p class="cxf-err">Não foi possível enviar. Confira os campos ou chame no WhatsApp (21) 97873-4616.</p>';
 	$o = '';
 	if (!$css) {
 		$css = true;
@@ -168,6 +168,6 @@ add_shortcode('cx_contato_form', function ($atts) {
 		. 'fetch(f.action,{method:"POST",headers:{"X-CX-Form":"1"},body:new FormData(f)}).then(function(x){return x.json()}).then(function(j){'
 		. 'r.innerHTML="<p class=\""+(j.ok?"cxf-ok":"cxf-err")+"\">"+(j.msg||"Erro ao enviar.")+"</p>";'
 		. 'if(j.ok){f.reset();b.textContent="Mensagem enviada";try{window.dataLayer=window.dataLayer||[];dataLayer.push({event:"formulario_contato"})}catch(e){}}else{b.disabled=false;b.textContent="Enviar mensagem"}'
-		. '}).catch(function(){r.innerHTML="<p class=\"cxf-err\">Sem conexão. Tente de novo ou chame no WhatsApp (21) 97294-4307.</p>";b.disabled=false;b.textContent="Enviar mensagem"})});})();</script>';
+		. '}).catch(function(){r.innerHTML="<p class=\"cxf-err\">Sem conexão. Tente de novo ou chame no WhatsApp (21) 97873-4616.</p>";b.disabled=false;b.textContent="Enviar mensagem"})});})();</script>';
 	return $o;
 });

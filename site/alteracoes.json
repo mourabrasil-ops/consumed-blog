@@ -312,6 +312,39 @@
       "id": "2026-12-02-flush-glaucoma-laser",
       "tipo": "css",
       "css": "/* flush 2026-12-02 glaucoma laser */"
+    },
+    {
+      "id": "2026-12-03-whats-novo-1",
+      "tipo": "substituir",
+      "pagina": "todas",
+      "de": "972944307",
+      "para": "978734616"
+    },
+    {
+      "id": "2026-12-03-whats-novo-2",
+      "tipo": "substituir",
+      "pagina": "todas",
+      "de": "97294-4307",
+      "para": "97873-4616"
+    },
+    {
+      "id": "2026-12-03-whats-novo-3",
+      "tipo": "substituir",
+      "pagina": "todas",
+      "de": "97294 4307",
+      "para": "97873 4616"
+    },
+    {
+      "id": "2026-12-03-whats-novo-4",
+      "tipo": "substituir",
+      "pagina": "todas",
+      "de": "97294.4307",
+      "para": "97873.4616"
+    },
+    {
+      "id": "2026-12-03-flush-whats",
+      "tipo": "css",
+      "css": "/* flush 2026-12-03 whats novo */"
     }
   ]
 }

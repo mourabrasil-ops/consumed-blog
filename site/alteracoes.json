@@ -345,6 +345,11 @@
       "id": "2026-12-03-flush-whats",
       "tipo": "css",
       "css": "/* flush 2026-12-03 whats novo */"
+    },
+    {
+      "id": "2026-12-03-flush-origem",
+      "tipo": "css",
+      "css": "/* flush 2026-12-03 origem do paciente */"
     }
   ]
 }

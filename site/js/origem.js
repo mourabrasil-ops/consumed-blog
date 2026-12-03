@@ -1,0 +1,102 @@
+/* Origem do paciente — Consumed Clínica de Olhos (ligação site → WhatsApp da Central → sistema da clínica).
+   Mantido pela aba "Site e Google Ads" (conta da clínica). Pedido do Dr. Gelson, 03/12/2026.
+   1) Guarda por 90 dias de onde a pessoa chegou (anúncio do Google: gclid, campanha, cidade; ou site).
+   2) No clique do WhatsApp da Central (21) 97873-4616, acrescenta "(cód. XXXXXX)" no fim da mensagem pronta
+      e registra o clique no sistema (só gravação; ninguém de fora consegue ler).
+   Não muda nada na aparência do site. Se algo falhar, o WhatsApp abre normalmente, sem o código. */
+(function () {
+  'use strict';
+  if (window.__consumedOrigem) return;
+  window.__consumedOrigem = true;
+
+  var NUM = '978734616';
+  var API = 'https://ogflxjolbwrzayjtxvhj.supabase.co/rest/v1/site_cliques';
+  var KEY = 'sb_publishable_yCe68KKjOhjZ6aFknnvIrQ_fNI6W_QP';
+  var LETRAS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  var CHAVE = 'consumed_origem';
+  var VALIDADE = 90 * 864e5;
+  var CAMPOS = ['gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'loc', 'int'];
+
+  function ler() { try { return JSON.parse(localStorage.getItem(CHAVE) || 'null'); } catch (e) { return null; } }
+  function gravar(o) { try { localStorage.setItem(CHAVE, JSON.stringify(o)); } catch (e) {} }
+  function corta(v, n) { return v ? String(v).slice(0, n) : null; }
+
+  // 1) Chegada: anúncio novo sempre substitui; visita comum só grava se não houver nada guardado
+  var origem = ler();
+  if (origem && Date.now() - origem.t > VALIDADE) origem = null;
+  try {
+    var q = new URLSearchParams(location.search), novo = {}, temAnuncio = false;
+    CAMPOS.forEach(function (c) { var v = q.get(c); if (v) { novo[c] = corta(v, 200); temAnuncio = true; } });
+    if (temAnuncio || !origem) {
+      novo.t = Date.now();
+      novo.entrada = corta(location.pathname, 300);
+      novo.ref = corta(document.referrer, 300);
+      origem = novo;
+      gravar(origem);
+    }
+  } catch (e) {}
+
+  function codigo() {
+    var a = new Uint8Array(6), s = '', i;
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(a);
+    else for (i = 0; i < 6; i++) a[i] = Math.floor(Math.random() * 256);
+    for (i = 0; i < 6; i++) s += LETRAS.charAt(a[i] % 32);
+    return s;
+  }
+
+  function eDaCentral(url) {
+    return typeof url === 'string' && url.indexOf(NUM) > -1 &&
+      /(api\.whatsapp\.com\/send|wa\.me\/|web\.whatsapp\.com\/send|whatsapp:\/\/send)/i.test(url);
+  }
+
+  function registrar(cod) {
+    var o = origem || {};
+    var corpo = {
+      codigo: cod, gclid: o.gclid || null, gbraid: o.gbraid || null, wbraid: o.wbraid || null,
+      utm_source: o.utm_source || null, utm_medium: o.utm_medium || null, utm_campaign: o.utm_campaign || null,
+      utm_content: o.utm_content || null, utm_term: o.utm_term || null, loc: corta(o.loc, 20), interesse: corta(o.int, 20),
+      pagina: corta(location.pathname, 300), entrada: o.entrada || null,
+      entrada_em: o.t ? new Date(o.t).toISOString() : null, referencia: o.ref || null
+    };
+    try {
+      fetch(API, {
+        method: 'POST', keepalive: true,
+        headers: { 'apikey': KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify(corpo)
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  // Acrescenta o código à mensagem pronta (uma vez só por link)
+  function marcar(url) {
+    try {
+      if (!eDaCentral(url) || /c%C3%B3d\.|c\u00f3d\./i.test(url)) return url;
+      var u = new URL(url, location.href);
+      var cod = codigo();
+      var texto = u.searchParams.get('text') || 'Ol\u00e1!';
+      u.searchParams.delete('text');
+      var resto = u.search ? u.search + '&' : '?';
+      registrar(cod);
+      // espaços como %20 (não "+") para o WhatsApp mostrar a mensagem certinha
+      return u.origin + u.pathname + resto + 'text=' + encodeURIComponent(texto + ' (c\u00f3d. ' + cod + ')') + u.hash;
+    } catch (e) { return url; }
+  }
+
+  // Links comuns (botões do site): troca o endereço na hora do clique, antes de abrir
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a || !eDaCentral(a.href)) return;
+    var original = a.getAttribute('href');
+    a.href = marcar(a.href);
+    // volta ao original depois, para o próximo clique gerar outro código
+    setTimeout(function () { a.setAttribute('href', original); }, 1500);
+  }, true);
+
+  // Botão flutuante (plugin) que abre o WhatsApp por window.open
+  var abrir = window.open;
+  window.open = function (url) {
+    var args = Array.prototype.slice.call(arguments);
+    if (eDaCentral(url)) args[0] = marcar(url);
+    return abrir.apply(window, args);
+  };
+})();

@@ -21,6 +21,6 @@ add_action('wp_footer', function () {
         set_transient('consumed_origem_js', $js, 15 * MINUTE_IN_SECONDS);
     }
     if ($js !== '') {
-        echo "\n<script id=\"consumed-origem\">" . str_replace('</script', '<\/script', $js) . "</script>\n";
+        echo "\n<script id=\"consumed-origem\" data-no-optimize=\"1\" data-no-defer=\"1\" data-cfasync=\"false\">" . str_replace('</script', '<\/script', $js) . "</script>\n";
     }
 }, 99);

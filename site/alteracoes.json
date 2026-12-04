@@ -350,6 +350,18 @@
       "id": "2026-12-03-flush-origem",
       "tipo": "css",
       "css": "/* flush 2026-12-03 origem do paciente */"
+    },
+    {
+      "id": "2026-12-04-catarata-antiga-msg",
+      "tipo": "substituir",
+      "pagina": 1548,
+      "de": "Gostaria%20de%20ter%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20CONSUMED",
+      "para": "Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20cirurgia%20de%20catarata."
+    },
+    {
+      "id": "2026-12-04-flush-catarata",
+      "tipo": "css",
+      "css": "/* flush 2026-12-04 catarata */"
     }
   ]
 }

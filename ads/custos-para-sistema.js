@@ -6,7 +6,7 @@
  * O sistema cruza com os pacientes que chegaram pelo WhatsApp e mostra o custo por paciente no CRM.
  * ATENÇÃO: este arquivo fica num repositório público, então a chave NÃO fica aqui. Ao instalar, troque
  * COLE_A_CHAVE_AQUI pela chave que a aba "Site e Google Ads" passar.
- * Mantido pela aba "Site e Google Ads" (conta da clínica), 04/12/2026. v2: manda também o nome de cada lugar.
+ * Mantido pela aba "Site e Google Ads" (conta da clínica), 04/12/2026. v3: cidade = onde a pessoa estava (local físico), com o nome de cada lugar.
  */
 var ENDERECO = 'https://ogflxjolbwrzayjtxvhj.supabase.co/functions/v1/ads-custos/COLE_A_CHAVE_AQUI';
 
@@ -27,12 +27,13 @@ function main() {
   }
   var totais = linhas.length;
 
-  // 2) Por cidade (se o Google não deixar, segue só com os totais)
+  // 2) Por cidade ONDE A PESSOA ESTAVA (não a cidade que ela pesquisou); se o Google não deixar, segue só com os totais
   try {
     var soma = {};
     var it2 = AdsApp.search(
       'SELECT segments.date, campaign.id, segments.geo_target_city, metrics.clicks, metrics.impressions, metrics.cost_micros, metrics.conversions ' +
-      'FROM geographic_view WHERE segments.date DURING LAST_30_DAYS AND metrics.impressions > 0');
+      'FROM geographic_view WHERE segments.date DURING LAST_30_DAYS AND metrics.impressions > 0 ' +
+      "AND geographic_view.location_type = 'LOCATION_OF_PRESENCE'");
     while (it2.hasNext()) {
       var g = it2.next();
       var loc = String((g.segments && g.segments.geoTargetCity) || '').replace(/\D/g, '');

@@ -447,6 +447,11 @@
    "id": "2026-12-05-flush-promessa",
    "tipo": "css",
    "css": "/* flush 2026-12-05 promessa por dia */"
+  },
+  {
+   "id": "2026-12-05-flush-promessa-2",
+   "tipo": "css",
+   "css": "/* flush 2026-12-05 promessa 2 */"
   }
  ]
 }

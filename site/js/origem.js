@@ -3,7 +3,10 @@
    1) Guarda por 90 dias de onde a pessoa chegou (anúncio do Google: gclid, campanha, cidade; ou site).
    2) No clique do WhatsApp da Central (21) 97873-4616, acrescenta "(cód. XXXXXX)" no fim da mensagem pronta
       e registra o clique no sistema (só gravação; ninguém de fora consegue ler).
-   Não muda nada na aparência do site. Se algo falhar, o WhatsApp abre normalmente, sem o código. */
+   3) "Consultas para hoje ou amanhã" (pedido do Dr. Gelson, 05/12/2026): o texto da página e a mensagem do botão mudam
+      conforme o dia, para a promessa ser sempre verdade: seg–qui "hoje ou amanhã" (depois das 16h: "amanhã");
+      sexta "hoje ou segunda-feira" (depois das 16h: "segunda-feira"); sábado e domingo "a partir de segunda-feira".
+   Se algo falhar, o WhatsApp abre normalmente, sem o código. */
 (function () {
   'use strict';
   if (window.__consumedOrigem) return;
@@ -35,6 +38,30 @@
       gravar(origem);
     }
   } catch (e) {}
+
+  // 3) Promessa de vaga conforme o dia (horário de São Paulo)
+  var PROMESSA = 'para hoje ou amanh\u00e3';
+  function promessa() {
+    try {
+      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short', hour: 'numeric', hourCycle: 'h23' })
+        .formatToParts(new Date());
+      var dia = '', hora = 0;
+      p.forEach(function (x) { if (x.type === 'weekday') dia = x.value; if (x.type === 'hour') hora = parseInt(x.value, 10); });
+      var tarde = hora >= 16;
+      if (dia === 'Sat' || dia === 'Sun') return 'a partir de segunda-feira';
+      if (dia === 'Fri') return tarde ? 'para segunda-feira' : 'para hoje ou segunda-feira';
+      return tarde ? 'para amanh\u00e3' : PROMESSA;
+    } catch (e) { return PROMESSA; }
+  }
+  function ajustaTexto(t) { return t && t.indexOf(PROMESSA) > -1 ? t.split(PROMESSA).join(promessa()) : t; }
+  function ajustaPagina() {
+    if (promessa() === PROMESSA || !document.body) return;
+    try {
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) if (n.nodeValue.indexOf(PROMESSA) > -1) n.nodeValue = ajustaTexto(n.nodeValue);
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustaPagina); else ajustaPagina();
 
   function codigo() {
     var a = new Uint8Array(6), s = '', i;
@@ -73,7 +100,7 @@
       if (!eDaCentral(url) || /c%C3%B3d\.|c\u00f3d\./i.test(url)) return url;
       var u = new URL(url, location.href);
       var cod = codigo();
-      var texto = u.searchParams.get('text') || 'Ol\u00e1!';
+      var texto = ajustaTexto(u.searchParams.get('text') || 'Ol\u00e1!');
       u.searchParams.delete('text');
       var resto = u.search ? u.search + '&' : '?';
       registrar(cod);

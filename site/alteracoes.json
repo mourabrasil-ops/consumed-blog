@@ -457,6 +457,11 @@
    "id": "2026-12-10-flush-horario-noite",
    "tipo": "css",
    "css": "/* flush 2026-12-10 faixa atendendo agora + promessa sabado */"
+  },
+  {
+   "id": "2026-12-10-flush-horario-noite-2",
+   "tipo": "css",
+   "css": "/* flush 2026-12-10 faixa 2 */"
   }
  ]
 }

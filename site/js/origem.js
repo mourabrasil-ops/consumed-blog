@@ -3,9 +3,14 @@
    1) Guarda por 90 dias de onde a pessoa chegou (anúncio do Google: gclid, campanha, cidade; ou site).
    2) No clique do WhatsApp da Central (21) 97873-4616, acrescenta "(cód. XXXXXX)" no fim da mensagem pronta
       e registra o clique no sistema (só gravação; ninguém de fora consegue ler).
-   3) "Consultas para hoje ou amanhã" (pedido do Dr. Gelson, 05/12/2026): o texto da página e a mensagem do botão mudam
-      conforme o dia, para a promessa ser sempre verdade: seg–qui "hoje ou amanhã" (depois das 16h: "amanhã");
-      sexta "hoje ou segunda-feira" (depois das 16h: "segunda-feira"); sábado e domingo "a partir de segunda-feira".
+   3) "Consultas para hoje ou amanhã" (pedido do Dr. Gelson, 05/12/2026; revisado 10/12): o texto da página e a mensagem
+      do botão mudam conforme o dia, para a promessa ser sempre verdade: seg–qui "hoje ou amanhã" (depois das 16h: "amanhã");
+      sexta "hoje ou amanhã" (depois das 16h: "sábado ou segunda-feira"); sábado até 12h "hoje ou segunda-feira";
+      sábado à tarde e domingo "a partir de segunda-feira".
+   4) Atendimento fora do horário da clínica (pedido do Dr. Gelson, 10/12/2026): seg–sex antes das 8h e depois das 18h,
+      sábado antes das 8h e depois das 12h, e domingo, o site mostra uma faixa "Estamos atendendo agora pelo WhatsApp"
+      e esconde os links de telefone (ninguém atende ligação nesses horários). A faixa só aparece quando o robô atende
+      (seg–sex 6h–22h, sábado 6h–12h, domingo 16h–22h).
    Se algo falhar, o WhatsApp abre normalmente, sem o código. */
 (function () {
   'use strict';
@@ -41,18 +46,61 @@
 
   // 3) Promessa de vaga conforme o dia (horário de São Paulo)
   var PROMESSA = 'para hoje ou amanh\u00e3';
+  // (revisado 10/12/2026, Dr. Gelson: sábado de manhã também tem médico)
   function promessa() {
     try {
-      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short', hour: 'numeric', hourCycle: 'h23' })
-        .formatToParts(new Date());
-      var dia = '', hora = 0;
-      p.forEach(function (x) { if (x.type === 'weekday') dia = x.value; if (x.type === 'hour') hora = parseInt(x.value, 10); });
-      var tarde = hora >= 16;
-      if (dia === 'Sat' || dia === 'Sun') return 'a partir de segunda-feira';
-      if (dia === 'Fri') return tarde ? 'para segunda-feira' : 'para hoje ou segunda-feira';
-      return tarde ? 'para amanh\u00e3' : PROMESSA;
+      var a = agoraSP(), dia = a.dia, hora = a.hora;
+      if (dia === 'Sun') return 'a partir de segunda-feira';
+      if (dia === 'Sat') return hora < 12 ? 'para hoje ou segunda-feira' : 'a partir de segunda-feira';
+      if (dia === 'Fri') return hora >= 16 ? 'para s\u00e1bado ou segunda-feira' : PROMESSA;
+      return hora >= 16 ? 'para amanh\u00e3' : PROMESSA;
     } catch (e) { return PROMESSA; }
   }
+  function agoraSP() {
+    var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short', hour: 'numeric', hourCycle: 'h23' })
+      .formatToParts(new Date());
+    var r = { dia: '', hora: 0 };
+    p.forEach(function (x) { if (x.type === 'weekday') r.dia = x.value; if (x.type === 'hour') r.hora = parseInt(x.value, 10); });
+    return r;
+  }
+  // 4) Telefone: seg–sex 8h–18h e sábado 8h–12h. Robô do WhatsApp (faixa "atendendo agora"): seg–sex 6h–22h,
+  //    sábado 6h–12h e domingo 16h–22h. A faixa só aparece quando o robô atende e o telefone não.
+  function foraDoHorario() {
+    try {
+      var a = agoraSP();
+      if (a.dia === 'Sun') return true;
+      if (a.dia === 'Sat') return a.hora < 8 || a.hora >= 12;
+      return a.hora < 8 || a.hora >= 18;
+    } catch (e) { return false; }
+  }
+  function roboAtende() {
+    try {
+      var a = agoraSP();
+      if (a.dia === 'Sun') return a.hora >= 16 && a.hora < 22;
+      if (a.dia === 'Sat') return a.hora >= 6 && a.hora < 12;
+      return a.hora >= 6 && a.hora < 22;
+    } catch (e) { return false; }
+  }
+  function ajustaForaDoHorario() {
+    if (!foraDoHorario() || !document.body || document.getElementById('consumed-agora')) return;
+    try {
+      var links = document.querySelectorAll('a[href^="tel:"]');
+      for (var i = 0; i < links.length; i++) links[i].style.display = 'none';
+      if (!roboAtende()) return;
+      var msg = 'Ol\u00e1! Quero marcar uma consulta ' + PROMESSA + '.';
+      var faixa = document.createElement('a');
+      faixa.id = 'consumed-agora';
+      faixa.href = 'https://wa.me/5521978734616?text=' + encodeURIComponent(msg);
+      faixa.target = '_blank';
+      faixa.rel = 'noopener';
+      faixa.textContent = '\ud83d\udcf2 Estamos atendendo agora pelo WhatsApp \u2014 marque sua consulta ' + promessa() + ' (ou no dia que preferir). Toque aqui.';
+      faixa.setAttribute('style', 'display:block;background:#1f9d55;color:#fff;text-align:center;padding:10px 16px;' +
+        'font:600 15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-decoration:none;position:relative;z-index:99999');
+      document.body.insertBefore(faixa, document.body.firstChild);
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustaForaDoHorario); else ajustaForaDoHorario();
+
   function ajustaTexto(t) { return t && t.indexOf(PROMESSA) > -1 ? t.split(PROMESSA).join(promessa()) : t; }
   function ajustaPagina() {
     if (promessa() === PROMESSA || !document.body) return;

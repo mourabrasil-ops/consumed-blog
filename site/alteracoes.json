@@ -462,6 +462,11 @@
    "id": "2026-12-10-flush-horario-noite-2",
    "tipo": "css",
    "css": "/* flush 2026-12-10 faixa 2 */"
+  },
+  {
+   "id": "2026-12-11-flush-robo-24h",
+   "tipo": "css",
+   "css": "/* flush 2026-12-11 faixa WhatsApp 24h */"
   }
  ]
 }

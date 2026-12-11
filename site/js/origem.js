@@ -73,21 +73,15 @@
       return a.hora < 8 || a.hora >= 18;
     } catch (e) { return false; }
   }
-  function roboAtende() {
-    try {
-      var a = agoraSP();
-      if (a.dia === 'Sun') return a.hora >= 16 && a.hora < 22;
-      if (a.dia === 'Sat') return a.hora >= 6 && a.hora < 12;
-      return a.hora >= 6 && a.hora < 22;
-    } catch (e) { return false; }
-  }
+  // Robô da Central atende 24 h, 7 dias (desde 11/12/2026).
+  function roboAtende() { return true; }
   function ajustaForaDoHorario() {
     if (!foraDoHorario() || !document.body || document.getElementById('consumed-agora')) return;
     try {
       var links = document.querySelectorAll('a[href^="tel:"]');
       for (var i = 0; i < links.length; i++) links[i].style.display = 'none';
       if (!roboAtende()) return;
-      var msg = 'Ol\u00e1! Quero marcar uma consulta ' + PROMESSA + '.';
+      var msg = 'Ol\u00e1! Quero marcar uma consulta ' + promessa() + '.';
       var faixa = document.createElement('a');
       faixa.id = 'consumed-agora';
       faixa.href = 'https://wa.me/5521978734616?text=' + encodeURIComponent(msg);

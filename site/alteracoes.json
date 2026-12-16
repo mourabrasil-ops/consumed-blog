@@ -467,6 +467,11 @@
    "id": "2026-12-11-flush-robo-24h",
    "tipo": "css",
    "css": "/* flush 2026-12-11 faixa WhatsApp 24h */"
+  },
+  {
+   "id": "2026-12-16-flush-seo",
+   "tipo": "css",
+   "css": "/* flush 2026-12-16 descricoes e dados para o Google */"
   }
  ]
 }

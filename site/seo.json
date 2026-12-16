@@ -1,0 +1,78 @@
+{
+ "_como_usar": "Lido pelo snippet snippets/seo-cabecalho.php a cada 15 min. 'descricoes': caminho da página -> descrição (até ~155 caracteres; sem 'melhor', sem promessa de resultado — CFM). 'dados_estruturados': JSON-LD colocado em todas as páginas. Mantido pela aba Site e Google Ads (aprovado pelo Dr. Gelson, 16/12/2026).",
+ "descricoes": {
+  "/": "Consumed Clínica de Olhos, Centro de Nova Iguaçu: consulta com oftalmologista, exames, catarata, glaucoma e retina. Particular e convênios.",
+  "/consulta-oftalmologista-nova-iguacu/": "Consulta com oftalmologista em Nova Iguaçu, com exame de vista completo. Particular e convênios. Marque pelo WhatsApp, inclusive para hoje ou amanhã.",
+  "/cirurgia-de-catarata-nova-iguacu/": "Cirurgia de catarata em Nova Iguaçu: avaliação com oftalmologista, exames e explicação dos tipos de lente. Marque sua avaliação pelo WhatsApp.",
+  "/catarata/": "O que é catarata, sintomas e como é a cirurgia. Avaliação com oftalmologista na Consumed, no Centro de Nova Iguaçu. Marque pelo WhatsApp.",
+  "/especialista-glaucoma-nova-iguacu/": "Especialista em glaucoma em Nova Iguaçu: consulta, pressão do olho, campo visual, OCT e laser. Particular e convênios. Marque pelo WhatsApp.",
+  "/glaucoma/": "Glaucoma: diagnóstico, exames, tratamento com colírio, laser e cirurgia na Consumed, em Nova Iguaçu. Marque sua consulta pelo WhatsApp.",
+  "/retina/": "Retina em Nova Iguaçu: mapeamento de retina, OCT, injeção intravítrea e cirurgia com especialista. Marque sua consulta pelo WhatsApp.",
+  "/convenios/": "Convênios atendidos pela Consumed Clínica de Olhos em Nova Iguaçu. Confira se o seu plano é aceito ou marque particular pelo WhatsApp.",
+  "/exames/": "Exames oftalmológicos em Nova Iguaçu: mapeamento de retina, OCT, campo visual, topografia, paquimetria e outros. Marque pelo WhatsApp.",
+  "/contato/": "Endereço, telefone e WhatsApp da Consumed Clínica de Olhos: Rua Coronel Bernardino de Melo, 1679, Centro de Nova Iguaçu, perto da estação.",
+  "/cirurgia-refrativa/": "Cirurgia refrativa para grau (miopia, astigmatismo, hipermetropia) em Nova Iguaçu: avaliação e exames na Consumed. Marque pelo WhatsApp.",
+  "/plastica-ocular/": "Plástica ocular em Nova Iguaçu: avaliação de pálpebras com oftalmologista na Consumed Clínica de Olhos. Marque pelo WhatsApp.",
+  "/laser-para-glaucoma-mlt-slt/": "Laser para glaucoma (MLT) em Nova Iguaçu: quando é indicado e como é feito. Avaliação com especialista na Consumed. Marque pelo WhatsApp.",
+  "/diabetes-exame-fundo-de-olho/": "Diabetes e olhos: por que fazer o exame de fundo de olho todo ano. Mapeamento de retina na Consumed, em Nova Iguaçu. Marque pelo WhatsApp.",
+  "/blog/": "Artigos sobre saúde dos olhos escritos pela equipe da Consumed Clínica de Olhos, em Nova Iguaçu."
+ },
+ "dados_estruturados": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Consumed Clínica de Olhos",
+   "alternateName": [
+    "Consumed",
+    "Consumed Olhos"
+   ],
+   "url": "https://consumedolhos.com.br/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "MedicalClinic",
+    "LocalBusiness"
+   ],
+   "@id": "https://consumedolhos.com.br/#clinica",
+   "name": "Consumed Clínica de Olhos",
+   "url": "https://consumedolhos.com.br/",
+   "logo": "https://consumedolhos.com.br/wp-content/uploads/2021/10/cropped-LogoIcon4-192x192.png",
+   "image": "https://consumedolhos.com.br/wp-content/uploads/2021/10/cropped-LogoIcon4-192x192.png",
+   "telephone": "+55-21-2667-0532",
+   "medicalSpecialty": "Ophthalmologic",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Coronel Bernardino de Melo, 1679 - Centro",
+    "addressLocality": "Nova Iguaçu",
+    "addressRegion": "RJ",
+    "postalCode": "26255-140",
+    "addressCountry": "BR"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:00",
+     "closes": "18:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "08:00",
+     "closes": "12:00"
+    }
+   ],
+   "areaServed": [
+    "Nova Iguaçu",
+    "Baixada Fluminense"
+   ]
+  }
+ ]
+}

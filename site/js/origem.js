@@ -95,6 +95,28 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustaForaDoHorario); else ajustaForaDoHorario();
 
+  // 4) Quem veio do ANÚNCIO vê o telefone exclusivo do anúncio (Api4Com (21) 3642-1100); os demais continuam com (21) 2667-0532.
+  //    Aprovado pelo Dr. Gelson em 16/12/2026 (número novo só para o Google Ads; Perfil da Empresa e visitas comuns ficam com o fixo).
+  function veioDoAnuncio() {
+    var o = ler();
+    return !!(o && (o.gclid || o.gbraid || o.wbraid || String(o.utm_medium || '').toLowerCase() === 'cpc'));
+  }
+  function trocaTelefone() {
+    if (!veioDoAnuncio() || !document.body) return;
+    try {
+      var links = document.querySelectorAll('a[href^="tel:"]');
+      for (var i = 0; i < links.length; i++) {
+        var h = links[i].getAttribute('href').replace(/[^0-9+]/g, '');
+        if (h.slice(-10) === '2126670532') links[i].setAttribute('href', 'tel:+552136421100');
+      }
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) {
+        if (n.nodeValue.indexOf('2667') > -1) n.nodeValue = n.nodeValue.replace(/2667[-\s.]?0532/g, '3642-1100');
+      }
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', trocaTelefone); else trocaTelefone();
+
   function ajustaTexto(t) { return t && t.indexOf(PROMESSA) > -1 ? t.split(PROMESSA).join(promessa()) : t; }
   function ajustaPagina() {
     if (promessa() === PROMESSA || !document.body) return;

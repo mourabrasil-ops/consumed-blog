@@ -472,6 +472,11 @@
    "id": "2026-12-16-flush-seo",
    "tipo": "css",
    "css": "/* flush 2026-12-16 descricoes e dados para o Google */"
+  },
+  {
+   "id": "2026-12-16-flush-tel-anuncio",
+   "tipo": "css",
+   "css": "/* flush 2026-12-16 telefone do anuncio 3642-1100 */"
   }
  ]
 }

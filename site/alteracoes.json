@@ -477,6 +477,39 @@
    "id": "2026-12-16-flush-tel-anuncio",
    "tipo": "css",
    "css": "/* flush 2026-12-16 telefone do anuncio 3642-1100 */"
+  },
+  {
+   "id": "2026-12-16-tel-anuncio-link-1565",
+   "tipo": "substituir",
+   "pagina": 1565,
+   "de": "tel:+552126670532",
+   "para": "tel:+552136421100"
+  },
+  {
+   "id": "2026-12-16-tel-anuncio-texto-1565",
+   "tipo": "substituir",
+   "pagina": 1565,
+   "de": "Ligar: (21) 2667-0532",
+   "para": "Ligar: (21) 3642-1100"
+  },
+  {
+   "id": "2026-12-16-tel-anuncio-link-1687",
+   "tipo": "substituir",
+   "pagina": 1687,
+   "de": "tel:+552126670532",
+   "para": "tel:+552136421100"
+  },
+  {
+   "id": "2026-12-16-tel-anuncio-texto-1687",
+   "tipo": "substituir",
+   "pagina": 1687,
+   "de": "Ligar: (21) 2667-0532",
+   "para": "Ligar: (21) 3642-1100"
+  },
+  {
+   "id": "2026-12-16-flush-tel-paginas",
+   "tipo": "css",
+   "css": "/* flush 2026-12-16 telefone do anuncio nas paginas 1565 e 1687 */"
   }
  ]
 }

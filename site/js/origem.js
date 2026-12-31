@@ -117,6 +117,17 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', trocaTelefone); else trocaTelefone();
 
+  // Klini suspensa a partir de 01/01/2027 (Dr. Gelson, 31/12): tira o nome de listas de convênios que vêm de blocos fixos
+  function tiraKlini() {
+    try {
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) {
+        if (n.nodeValue.indexOf('Klini') > -1) n.nodeValue = n.nodeValue.replace(/,\s*Klini(\s*Sa[uú]de)?(?=\s*[,e])/g, '');
+      }
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tiraKlini); else tiraKlini();
+
   function ajustaTexto(t) { return t && t.indexOf(PROMESSA) > -1 ? t.split(PROMESSA).join(promessa()) : t; }
   function ajustaPagina() {
     if (promessa() === PROMESSA || !document.body) return;

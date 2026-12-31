@@ -510,6 +510,18 @@
    "id": "2026-12-16-flush-tel-paginas",
    "tipo": "css",
    "css": "/* flush 2026-12-16 telefone do anuncio nas paginas 1565 e 1687 */"
+  },
+  {
+   "id": "2026-12-31-klini-texto",
+   "tipo": "substituir",
+   "pagina": "todas",
+   "de": "Mediservice, Klini, Amil",
+   "para": "Mediservice, Amil"
+  },
+  {
+   "id": "2026-12-31-klini-logo",
+   "tipo": "css",
+   "css": "/* Klini suspensa a partir de 01/01/2027 (Ana Carolina/Dr. Gelson 31/12) */ img[src*=\"ConvenioKlini\"]{display:none!important} figure:has(img[src*=\"ConvenioKlini\"]),.gallery-item:has(img[src*=\"ConvenioKlini\"]),li:has(> img[src*=\"ConvenioKlini\"]){display:none!important}"
   }
  ]
 }
